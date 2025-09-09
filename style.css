@@ -1,0 +1,77 @@
+body {
+    font-family: 'Meiryo', 'Hiragino Kaku Gothic ProN', sans-serif;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background-color: #f0f0f0;
+    color: #333;
+}
+
+h1 {
+    color: #005ab3; /* Besterra's corporate color */
+}
+
+#game-container {
+    width: 80%;
+    max-width: 800px;
+    text-align: center;
+    background-color: #fff;
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+#sentence-display {
+    font-size: 1.5rem;
+    margin-bottom: 1.5rem;
+    min-height: 50px;
+    color: #555;
+}
+
+#input-area {
+    width: 100%;
+    padding: 0.5rem;
+    font-size: 1.2rem;
+    border: 2px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+#input-area:focus {
+    outline: none;
+    border-color: #005ab3;
+}
+
+#feedback {
+    min-height: 20px;
+    margin-top: 1rem;
+    font-weight: bold;
+}
+
+.correct {
+    color: #28a745;
+}
+
+.incorrect {
+    color: #dc3545;
+    text-decoration: line-through;
+}
+
+#start-button {
+    margin-top: 1rem;
+    padding: 0.8rem 2rem;
+    font-size: 1.2rem;
+    color: #fff;
+    background-color: #005ab3;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+#start-button:hover {
+    background-color: #004494;
+}
