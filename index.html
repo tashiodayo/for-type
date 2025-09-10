@@ -1,20 +1,40 @@
+
 <!DOCTYPE html>
 <html lang="ja">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>タイピングゲーム</title>
+    <title>タイピングゲーム - Besterra Edition</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+
     <h1>タイピングゲーム</h1>
     <p>Besterra Edition</p>
-    <div id="game-container">
-        <div id="sentence-display" class="sentence"></div>
-        <input type="text" id="input-area" autofocus>
-        <div id="feedback"></div>
+
+    <div id="game-wrapper">
+        <!-- Main Game Screen -->
+        <div id="game-container" style="display: none;">
+            <div id="stats-container">
+                <div>スコア: <span id="score">0</span></div>
+                <div>残り時間: <span id="timer">60</span>s</div>
+                <div>ミス: <span id="mistakes">0</span></div>
+            </div>
+            <div id="word-display" class="word"></div>
+            <div id="reading-display" class="reading"></div>
+        </div>
+
+        <!-- Results Screen -->
+        <div id="results-container" class="results" style="display: none;">
+            <h2>ゲームオーバー！</h2>
+            <p>スコア: <span id="final-score">0</span></p>
+            <p>クリアした単語数: <span id="words-cleared">0</span></p>
+            <p>正解率: <span id="accuracy">0%</span></p>
+        </div>
+
         <button id="start-button">スタート</button>
     </div>
+
     <script src="script.js"></script>
 </body>
 </html>
